@@ -4,14 +4,6 @@ type Config struct{}
 
 type Configurator func(*Config)
 
-func defaultConfig() *Config {
-	return &Config{}
-}
+func defaultConfig() *Config { _ = "STUB: not implemented"; return nil }
 
-func New(configurators ...Configurator) *Config {
-	config := defaultConfig()
-	for _, configurator := range configurators {
-		configurator(config)
-	}
-	return config
-}
+func New(configurators ...Configurator) *Config { _ = "STUB: not implemented"; return nil }

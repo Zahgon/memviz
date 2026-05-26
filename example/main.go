@@ -2,8 +2,9 @@ package main
 
 import (
 	"bytes"
-	"github.com/bradleyjkemp/memviz"
 	"io/ioutil"
+
+	"github.com/bradleyjkemp/memviz"
 )
 
 type tree struct {
